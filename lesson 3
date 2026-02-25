@@ -1,0 +1,125 @@
+bool = True
+bool2 = False
+
+print(bool,bool2)
+print(5==3)
+print(5=="3")
+print(5!=1)
+print(5>3,5<3,5>=1,5<=3)
+
+if 10>5:
+    print("This statement is true")
+print("Outside")
+
+number = 5
+if number > 0:
+    print("We still have tickets remaining")
+
+age = 20
+if age > 18:
+    print("You are an adult")
+else:
+    print("You are not an adult")
+
+age = 16
+if age > 18:
+    print("The prize is 500 lek")
+elif age > 10:
+    print("The prize is 200 lek")
+else:
+    print("You can enter for free")
+
+#Level 1
+print(5==5)
+print(4!=3)
+print(9>10)
+print(3<2)
+print(6>=5)
+print(7<=10)
+
+number = 20
+if number > 10:
+    print("This statement is true")
+
+number1 = 5
+number2 = 13
+if number1 == number2:
+    print("They are equal")
+else:
+    print("They are not equal")
+
+#Level 2
+number3 = 7
+if number3 > 0:
+    print("Its positive")
+else:
+    print("Its not positive")
+
+score = 55
+if score < 50:
+    print("Fail")
+else:
+    print("Pass")
+
+number4 = 6
+if number4 %2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+#Level 3
+age = 16
+if age > 18:
+    print("They are an adult")
+else:
+    print("They are a minor")
+
+number5 = 9
+number6 = 7
+if number6 > number5:
+    print("Number6 is greater than Number5")
+elif number6 < number5:
+    print("Number5 is greater than Number6")
+else:
+    print("Neither")
+
+password = "haioeb19"
+password2 = "haibpe29"
+if password == password2:
+    print("Press enter")
+else:
+    print("Incorrect password, check again.")
+
+#Level 4
+grade = 99
+if grade >= 91-100:
+    print("You have achieved an A")
+elif grade >= 80-90:
+    print("You have achieved a B")
+else:
+    print("You have Failed")
+
+temp = 27
+if temp < 10:
+    print("The temperature is cold today")
+elif 10 <= temp <= 24:
+    print("The temperature is warm today.")
+else:
+    print("The temperature is hot today.")
+
+numb = 1047
+if numb < 100:
+    print("This number is small")
+elif 100<= numb <= 1000:
+    print("This number is big")
+else:
+    print("This number is a large number")
+
+username = "Keoshbfc30"
+password3 = "keksbe39w92"
+correct_username = "Keoshbfc30"
+correct_password = "keksbe39w92"
+if correct_username == username and correct_password == password3:
+    print("Access Granted")
+else:
+    print("Access Denied")
